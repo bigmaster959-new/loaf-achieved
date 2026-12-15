@@ -10,9 +10,12 @@ loaf overhead on a wooden board. The loaf is gloriously lopsided,
 sagging over the board's dipping edge, and the robot could not be
 prouder: one glowing eye sparkles, the other squints with pride.
 
-The picture is drawn entirely with PIL shapes in `main.py` (original
-illustration, no text), rendered at 3x and downscaled to a 1024x1024
-PNG at `/output/entry.png`.
+The picture is an original illustration (no text) drawn entirely in
+`main.py` with a small standard-library-only software rasteriser —
+spans, ellipses, polygons and thick strokes on a 2x supersampled
+buffer, box-downscaled to a 1024x1024 PNG at `/output/entry.png` and
+encoded with `zlib`. Zero third-party dependencies, so it runs to
+completion in a few seconds in any bare `python3` sandbox.
 
 ## Run
 
